@@ -23,4 +23,14 @@ Analyse comparative d’un scan TCP et de la capture réseau associée en labora
 ping -c 4 192.168.56.1
 ss -tuln
 nmap -sS -sV -Pn -oN resultats_nmap.txt 192.168.56.1
+```
+## Lab TryHackMe — Nmap (`furthernmap`)
 
+- **Cible :** `10.113.167.205` (depuis l'AttackBox `10.113.148.55`, MAC `06:FF:FD:93:B6:3F`)
+- **Ports ouverts (scan TCP SYN) :** `21/tcp` (ftp), `53/tcp` (domain), `80/tcp` (http), `135/tcp` (msrpc), `3389/tcp` (ms-wbt-server)
+- **Scan Xmas (référence) :** `999 open|filtered tcp ports (no-response)` sur `1-999`
+- **Script `ftp-anon` :** connexion anonyme autorisée (`FTP code 230`, listage en `TIMEOUT`)
+- **Statut :** salle complétée à 100 %
+- **Preuves archivées :**
+  - `nmap_t14_outputs.txt`
+  - `Capture d'écran 2026-12-21 111305.png`
