@@ -34,3 +34,5 @@ nmap -sS -sV -Pn -oN resultats_nmap.txt 192.168.56.1
 - **Preuves archivées :**
   - `nmap_t14_outputs.txt`
   - `Capture d'écran 2026-12-21 111305.png`
+
+![Validation TryHackMe Nmap](Capture%20d'%C3%A9cran%202026-12-21%20111305.png)
