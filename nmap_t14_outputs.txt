@@ -1,0 +1,20 @@
+21/tcp   open  ftp           syn-ack ttl 128
+53/tcp   open  domain        syn-ack ttl 128
+80/tcp   open  http          syn-ack ttl 128
+135/tcp  open  msrpc         syn-ack ttl 128
+3389/tcp open  ms-wbt-server syn-ack ttl 128
+MAC Address: 06:FF:FD:93:B6:3F (Unknown)
+
+# Nmap done at Mon Dec 21 09:29:25 2026 -- 1 IP address (1 host up) scanned in 14.34 seconds
+# Nmap 7.94SVN scan initiated Mon Dec 21 09:32:02 2026 as: /usr/bin/nmap -p 21 --script=ftp-anon -oN ftp_anon_t14.txt 10.113.167.205
+Nmap scan report for ip-10-113-167-205.eu-central-1.compute.internal (10.113.167.205)
+Host is up (0.00011s latency).
+
+PORT   STATE SERVICE
+21/tcp open  ftp
+| ftp-anon: Anonymous FTP login allowed (FTP code 230)
+|_Can't get directory listing: TIMEOUT
+MAC Address: 06:FF:FD:93:B6:3F (Unknown)
+
+# Nmap done at Mon Dec 21 09:32:32 2026 -- 1 IP address (1 host up) scanned in 30.45 seconds
+root@ip-10-113-148-55:~#   
